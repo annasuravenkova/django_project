@@ -26,3 +26,6 @@ printpublishedposts:
 
 createpost:
 	uv run manage.py create_post
+
+test:
+	uv run manage.py test
